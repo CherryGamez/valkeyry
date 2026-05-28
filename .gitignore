@@ -79,7 +79,8 @@ agenthub/agents/youtube/db
 memory/test_credentials.md
 
 # Mobile development
-android-sdk/
+android-sdk/target/ipaas-platform-1.0.0.jar
+target/ipaas-platform-1.0.0.jar
 .env
 .env.*
 *.env
